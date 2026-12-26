@@ -1,0 +1,35 @@
+Credit Card Transaction Fraud Detection
+Project Overview
+
+This project focuses on detecting fraudulent credit card transactions using Machine Learning techniques.
+
+Project Files
+Opration.ipynb – Jupyter Notebook containing the project implementation.
+fraudTest.csv.zip – Dataset (hosted separately because of its size).
+Technologies Used
+Python
+Pandas
+NumPy
+Matplotlib
+Seaborn
+Scikit-learn
+Jupyter Notebook
+Dataset
+
+The dataset is hosted separately because it exceeds GitHub's browser upload limit.
+
+Dataset Download: https://drive.google.com/file/d/1AUomuzEQll4n_Y7vBH6OMggYmjvoY-NY/view?usp=sharing
+
+How to Run
+Download the dataset.
+Open Opration.ipynb in Google Colab or Jupyter Notebook.
+Update the dataset file path in the notebook.
+Install the required Python libraries.
+Run the notebook cells sequentially.
+Project Objective
+
+To identify potentially fraudulent credit card transactions using data analysis and machine learning.
+
+Author
+
+Add your name here. Mithu Kumar
